@@ -21,3 +21,13 @@ else:
     grade = "D"
 
 print("Grade:", grade)
+print("Tamil:", tamil)
+print("English:", english)
+print("Maths:", maths)
+print("Science:", science)
+print("Social:", social)
+
+if average >= 35:
+    print("Result: Pass")
+else:
+    print("Result: Fail")
