@@ -11,3 +11,13 @@ average = total / 5
 print("Name:", name)
 print("Total:", total)
 print("Average:", average)
+if average >= 90:
+    grade = "A"
+elif average >= 80:
+    grade = "B"
+elif average >= 70:
+    grade = "C"
+else:
+    grade = "D"
+
+print("Grade:", grade)
